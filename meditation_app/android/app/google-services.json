@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "32128356300",
+    "project_id": "meditation-app-a8e4a",
+    "storage_bucket": "meditation-app-a8e4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32128356300:android:ce434a36bf426b96fc5769",
+        "android_client_info": {
+          "package_name": "com.example.meditation_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "32128356300-jjicr9n6ql7c46nuat5tjeimen4kcvi5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.meditation_app",
+            "certificate_hash": "138b4eb2945abec4372c0e71cc22cbba0c0e10c8"
+          }
+        },
+        {
+          "client_id": "32128356300-htq4jk1nr7jv7dvtj7tgeb98cajnfebm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9dI07iwfruFnPCZpvMBUDx58RqfMwOck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "32128356300-htq4jk1nr7jv7dvtj7tgeb98cajnfebm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "32128356300-ac18ov3kcjm01bvritfn2ksnhkth0as2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.meditationApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
